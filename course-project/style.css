@@ -1,6 +1,18 @@
 
 body {
-    background-color:rgb(248, 253, 255)
+    background-color:rgb(238, 250, 255);
+}
+
+
+.pilot {
+    color: #6a0dad;
+    text-align: center;
+}
+
+.pilot-player {
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
 }
 nav ul {
   list-style-type: none;
@@ -21,4 +33,183 @@ nav li a {
 
 nav li a:hover {
   background-color: #9585bc;
+}
+
+.h2recommendation {
+    color: #6a0dad;
+    text-align: center;
+}
+
+.recommendation {
+    display: flex;
+    gap: 20px;        
+    flex-wrap: wrap; 
+}
+
+.films {
+     background-color: #ffffff;
+    font-size: 1.25rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 50px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    max-width: 1000px;
+    margin: 20px auto;
+
+}
+.comics {
+     background-color: #ffffff;
+    font-size: 1.25rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 50px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    max-width: 1000px;
+    margin: 20px auto;
+
+}
+.series {
+    background-color: #ffffff;
+    font-size: 1.25rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 50px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    max-width: 1000px;
+    margin: 20px auto;
+
+}
+.indie {
+    background-color: #ffffff;
+    font-size: 1.25rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 50px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    max-width: 1000px;
+    margin: 20px auto;
+
+}
+.catalog {
+    background-color: #ffffff;
+    font-size: 1.25rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 50px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.mission {
+    background-color: #ffffff;
+    font-size: 1.25rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 50px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    max-width: 1000px;
+    margin: 20px auto;
+}
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    padding: 20px 0;
+}
+
+.catalog-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease; 
+}
+
+.catalog-card:hover {
+    transform: translateY(-5px);
+}
+
+.catalog-card img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.catalog-card h3 {
+    margin: 12px 0 4px;
+    font-size: 1.2rem;
+}
+
+.genre {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #8b75c9; 
+    margin: 0 0 8px;
+}
+
+.card-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 14px;
+    background-color: #a390e4;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.card-btn:hover {
+    background-color: #826cc9;
+}
+
+
+
+
+
+.calendar-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-table caption {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.calendar-table th, 
+.calendar-table td {
+    border: 1px solid #dddddd;
+    text-align: center;
+    padding: 15px;
+    width: 14.28%; 
+}
+
+.calendar-table th {
+    background-color: #6a0dad; 
+    color: white;
+    font-weight: bold;
+}
+
+.calendar-table td {
+    height: 80px;
+    vertical-align: top;
+    color: #555555;
+}
+
+.calendar-table td:empty {
+    background-color: #f9f9f9; 
 }
